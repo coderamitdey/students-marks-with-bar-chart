@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "name": "Rahim Ahmed",
+    "bangla": 85,
+    "english": 78,
+    "math": 92,
+    "science": 88,
+    "ict": 90,
+    "avg": 86.6
+  },
+  {
+    "id": 2,
+    "name": "Karim Hossain",
+    "bangla": 75,
+    "english": 70,
+    "math": 82,
+    "science": 80,
+    "ict": 85,
+    "avg": 78.4
+  },
+  {
+    "id": 3,
+    "name": "Sumaiya Akter",
+    "bangla": 92,
+    "english": 88,
+    "math": 95,
+    "science": 90,
+    "ict": 94,
+    "avg": 91.8
+  },
+  {
+    "id": 4,
+    "name": "Nadim Islam",
+    "bangla": 68,
+    "english": 72,
+    "math": 80,
+    "science": 75,
+    "ict": 70,
+    "avg": 73.0
+  },
+  {
+    "id": 5,
+    "name": "Faria Rahman",
+    "bangla": 88,
+    "english": 85,
+    "math": 91,
+    "science": 89,
+    "ict": 87,
+    "avg": 88.0
+  },
+  {
+    "id": 6,
+    "name": "Tuhin Chowdhury",
+    "bangla": 60,
+    "english": 65,
+    "math": 70,
+    "science": 68,
+    "ict": 72,
+    "avg": 67.0
+  },
+  {
+    "id": 7,
+    "name": "Mim Sultana",
+    "bangla": 95,
+    "english": 90,
+    "math": 98,
+    "science": 94,
+    "ict": 96,
+    "avg": 94.6
+  },
+  {
+    "id": 8,
+    "name": "Rakib Hasan",
+    "bangla": 78,
+    "english": 74,
+    "math": 82,
+    "science": 79,
+    "ict": 80,
+    "avg": 78.6
+  },
+  {
+    "id": 9,
+    "name": "Arifa Jahan",
+    "bangla": 84,
+    "english": 88,
+    "math": 90,
+    "science": 86,
+    "ict": 89,
+    "avg": 87.4
+  },
+  {
+    "id": 10,
+    "name": "Sakib Khan",
+    "bangla": 70,
+    "english": 75,
+    "math": 78,
+    "science": 73,
+    "ict": 76,
+    "avg": 74.4
+  },
+  {
+    "id": 11,
+    "name": "Tanvir Hasan",
+    "bangla": 77,
+    "english": 82,
+    "math": 79,
+    "science": 85,
+    "ict": 80,
+    "avg": 80.6
+  },
+  {
+    "id": 12,
+    "name": "Nabila Rahman",
+    "bangla": 81,
+    "english": 77,
+    "math": 88,
+    "science": 90,
+    "ict": 86,
+    "avg": 84.4
+  },
+  {
+    "id": 13,
+    "name": "Imran Chowdhury",
+    "bangla": 65,
+    "english": 70,
+    "math": 68,
+    "science": 72,
+    "ict": 69,
+    "avg": 68.8
+  },
+  {
+    "id": 14,
+    "name": "Sabrina Akter",
+    "bangla": 90,
+    "english": 88,
+    "math": 92,
+    "science": 91,
+    "ict": 95,
+    "avg": 91.2
+  },
+  {
+    "id": 15,
+    "name": "Rashed Alam",
+    "bangla": 74,
+    "english": 80,
+    "math": 78,
+    "science": 75,
+    "ict": 77,
+    "avg": 76.8
+  },
+  {
+    "id": 16,
+    "name": "Shaila Sultana",
+    "bangla": 85,
+    "english": 87,
+    "math": 90,
+    "science": 88,
+    "ict": 86,
+    "avg": 87.2
+  },
+  {
+    "id": 17,
+    "name": "Fahim Islam",
+    "bangla": 69,
+    "english": 72,
+    "math": 70,
+    "science": 68,
+    "ict": 71,
+    "avg": 70.0
+  },
+  {
+    "id": 18,
+    "name": "Mousumi Rahman",
+    "bangla": 93,
+    "english": 95,
+    "math": 98,
+    "science": 92,
+    "ict": 96,
+    "avg": 94.8
+  },
+  {
+    "id": 19,
+    "name": "Sabbir Hossain",
+    "bangla": 76,
+    "english": 78,
+    "math": 80,
+    "science": 74,
+    "ict": 77,
+    "avg": 77.0
+  },
+  {
+    "id": 20,
+    "name": "Rumana Akter",
+    "bangla": 82,
+    "english": 85,
+    "math": 87,
+    "science": 83,
+    "ict": 84,
+    "avg": 84.2
+  },
+  {
+    "id": 21,
+    "name": "Jahid Hasan",
+    "bangla": 64,
+    "english": 68,
+    "math": 66,
+    "science": 65,
+    "ict": 67,
+    "avg": 66.0
+  },
+  {
+    "id": 22,
+    "name": "Taslima Begum",
+    "bangla": 88,
+    "english": 90,
+    "math": 92,
+    "science": 87,
+    "ict": 89,
+    "avg": 89.2
+  },
+  {
+    "id": 23,
+    "name": "Anik Rahman",
+    "bangla": 75,
+    "english": 77,
+    "math": 79,
+    "science": 74,
+    "ict": 76,
+    "avg": 76.2
+  },
+  {
+    "id": 24,
+    "name": "Nusrat Jahan",
+    "bangla": 91,
+    "english": 93,
+    "math": 95,
+    "science": 90,
+    "ict": 92,
+    "avg": 92.2
+  },
+  {
+    "id": 25,
+    "name": "Shakib Ahmed",
+    "bangla": 68,
+    "english": 70,
+    "math": 72,
+    "science": 69,
+    "ict": 71,
+    "avg": 70.0
+  },
+  {
+    "id": 26,
+    "name": "Mita Chowdhury",
+    "bangla": 84,
+    "english": 86,
+    "math": 88,
+    "science": 83,
+    "ict": 85,
+    "avg": 85.2
+  },
+  {
+    "id": 27,
+    "name": "Fardin Karim",
+    "bangla": 73,
+    "english": 75,
+    "math": 77,
+    "science": 70,
+    "ict": 72,
+    "avg": 73.4
+  },
+  {
+    "id": 28,
+    "name": "Sabina Akter",
+    "bangla": 95,
+    "english": 97,
+    "math": 99,
+    "science": 94,
+    "ict": 96,
+    "avg": 96.2
+  },
+  {
+    "id": 29,
+    "name": "Tanvir Alam",
+    "bangla": 66,
+    "english": 69,
+    "math": 71,
+    "science": 65,
+    "ict": 68,
+    "avg": 67.8
+  },
+  {
+    "id": 30,
+    "name": "Roksana Rahman",
+    "bangla": 80,
+    "english": 82,
+    "math": 85,
+    "science": 79,
+    "ict": 81,
+    "avg": 81.4
+  },
+  {
+    "id": 31,
+    "name": "Imtiaz Hossain",
+    "bangla": 70,
+    "english": 73,
+    "math": 75,
+    "science": 72,
+    "ict": 74,
+    "avg": 72.8
+  },
+  {
+    "id": 32,
+    "name": "Farhana Akter",
+    "bangla": 88,
+    "english": 90,
+    "math": 92,
+    "science": 87,
+    "ict": 89,
+    "avg": 89.2
+  },
+  {
+    "id": 33,
+    "name": "Rafiqul Islam",
+    "bangla": 77,
+    "english": 79,
+    "math": 81,
+    "science": 76,
+    "ict": 78,
+    "avg": 78.2
+  },
+  {
+    "id": 34,
+    "name": "Shila Begum",
+    "bangla": 92,
+    "english": 94,
+    "math": 96,
+    "science": 91,
+    "ict": 93,
+    "avg": 93.2
+  },
+  {
+    "id": 35,
+    "name": "Jahid Alam",
+    "bangla": 65,
+    "english": 67,
+    "math": 69,
+    "science": 64,
+    "ict": 66,
+    "avg": 66.2
+  },
+  {
+    "id": 36,
+    "name": "Rumana Chowdhury",
+    "bangla": 85,
+    "english": 87,
+    "math": 89,
+    "science": 84,
+    "ict": 86,
+    "avg": 86.2
+  },
+  {
+    "id": 37,
+    "name": "Fahim Karim",
+    "bangla": 72,
+    "english": 75,
+    "math": 77,
+    "science": 70,
+    "ict": 73,
+    "avg": 73.4
+  },
+  {
+    "id": 38,
+    "name": "Mousumi Begum",
+    "bangla": 94,
+    "english": 96,
+    "math": 98,
+    "science": 93,
+    "ict": 95,
+    "avg": 95.2
+  },
+  {
+    "id": 39,
+    "name": "Sabbir Alam",
+    "bangla": 69,
+    "english": 71,
+    "math": 73,
+    "science": 68,
+    "ict": 70,
+    "avg": 70.2
+  },
+  {
+    "id": 40,
+    "name": "Roksana Akter",
+    "bangla": 81,
+    "english": 83,
+    "math": 85,
+    "science": 80,
+    "ict": 82,
+    "avg": 82.2
+  },
+  {
+    "id": 41,
+    "name": "Jahid Rahman",
+    "bangla": 74,
+    "english": 76,
+    "math": 78,
+    "science": 73,
+    "ict": 75,
+    "avg": 75.2
+  },
+  {
+    "id": 42,
+    "name": "Taslima Akter",
+    "bangla": 89,
+    "english": 91,
+    "math": 93,
+    "science": 88,
+    "ict": 90,
+    "avg": 90.2
+  },
+  {
+    "id": 43,
+    "name": "Anik Hossain",
+    "bangla": 67,
+    "english": 69,
+    "math": 71,
+    "science": 66,
+    "ict": 68,
+    "avg": 68.2
+  },
+  {
+    "id": 44,
+    "name": "Nusrat Rahman",
+    "bangla": 83,
+    "english": 85,
+    "math": 87,
+    "science": 82,
+    "ict": 84,
+    "avg": 84.2
+  },
+  {
+    "id": 45,
+    "name": "Shakib Chowdhury",
+    "bangla": 70,
+    "english": 72,
+    "math": 74,
+    "science": 69,
+    "ict": 71,
+    "avg": 71.2
+  },
+  {
+    "id": 46,
+    "name": "Mita Rahman",
+    "bangla": 91,
+    "english": 93,
+    "math": 95,
+    "science": 90,
+    "ict": 92,
+    "avg": 92.2
+  },
+  {
+    "id": 47,
+    "name": "Fardin Akter",
+    "bangla": 66,
+    "english": 68,
+    "math": 70,
+    "science": 65,
+    "ict": 67,
+    "avg": 67.2
+  },
+  {
+    "id": 48,
+    "name": "Sabina Karim",
+    "bangla": 87,
+    "english": 89,
+    "math": 91,
+    "science": 86,
+    "ict": 88,
+    "avg": 88.2
+  },
+  {
+    "id": 49,
+    "name": "Tanvir Rahman",
+    "bangla": 72,
+    "english": 74,
+    "math": 76,
+    "science": 71,
+    "ict": 73,
+    "avg": 73.2
+  },
+  {
+    "id": 50,
+    "name": "Sadia Karim",
+    "bangla": 90,
+    "english": 92,
+    "math": 94,
+    "science": 89,
+    "ict": 91,
+    "avg": 91.2
+  }
+]
